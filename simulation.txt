@@ -1,0 +1,12 @@
+HiveMind Simulation Raport
+Map mode: PROCEDURAL
+Delivered: 50 / 50
+Late delivered: 11
+Undelivered: 0
+Agents dead: 0
+Total reward: 25805
+Operating cost: 1485
+Penalty dead agents: 0
+Penalty undelivered: 0
+Penalty late: 550
+Final profit: 23770
